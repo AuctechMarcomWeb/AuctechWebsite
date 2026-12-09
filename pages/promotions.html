@@ -995,7 +995,6 @@
 										
 
 										</div>
-									</div>
 
 									<!-- Tab panels + promo -->
 									<div
@@ -1892,31 +1891,48 @@
 
 <section class="pbs-10 pbe-16 md:pbs-16 md:pbe-24">
   <div class="container">
-    <div class="text-center mbe-12">
-      <span class="inline-block rounded-full bg-brand-100 px-4 py-1.5 text-sm font-semibold text-primary mbe-4">Special Offers</span>
-      <h1 class="text-3xl md:text-4xl font-bold text-black mbe-4">Today's Best Deals</h1>
-      <p class="text-gray-500 max-w-xl mx-auto">Don't miss out on these amazing offers! Save big on your favorite groceries.</p>
+    <div class="mb-10 flex flex-col gap-5 sm:flex-row sm:items-end sm:justify-between">
+      <div>
+        <span class="inline-flex items-center gap-2 rounded-full bg-brand-100 px-4 py-1.5 text-sm font-semibold text-primary mbe-4">
+          <i class="fa-solid fa-tag" aria-hidden="true"></i>
+          Special offers
+        </span>
+        <h1 class="text-3xl md:text-4xl font-bold text-black mbe-3">Good food. Better prices.</h1>
+        <p class="text-gray-500 max-w-xl">Fresh picks and everyday essentials, with a little extra value in every basket.</p>
+      </div>
+      <a href="#hot-deals" class="promotion-cta inline-flex w-fit items-center gap-2 whitespace-nowrap rounded-full border border-gray-200 bg-white px-5 py-3 text-sm font-semibold text-gray-700 transition-colors hover:border-primary hover:text-primary">
+        Explore all deals
+        <i class="fa-solid fa-arrow-down text-xs" aria-hidden="true"></i>
+      </a>
     </div>
-    <div class="grid md:grid-cols-2 gap-6 mbe-10">
-      <div class="bg-gradient-to-r from-[#C5A54E] to-[#9a7d2e] rounded-2xl p-8 text-white relative overflow-hidden">
-        <div class="relative z-1">
+    <div class="grid md:grid-cols-2 gap-5 mbe-12">
+      <div class="promotion-offer--fresh rounded-2xl p-6 sm:p-8 text-white relative overflow-hidden min-h-56">
+        <img src="../assets/images/banners/banner-1.png" alt="" aria-hidden="true" class="promotion-offer-art">
+        <div class="promotion-copy relative z-10">
           <span class="inline-block bg-white/20 rounded-full px-3 py-1 text-xs font-semibold mbe-3">Limited Time</span>
-          <h2 class="text-2xl font-bold mbe-2">Flat 30% OFF</h2>
+          <h2 class="text-2xl font-bold text-white mbe-2">Flat 30% OFF</h2>
           <p class="text-white/80 mbe-4">On all fresh fruits &amp; vegetables</p>
           <span class="inline-block bg-white text-primary rounded-full px-4 py-2 text-sm font-bold">Code: FRESH30</span>
         </div>
       </div>
-      <div class="bg-gradient-to-r from-[#3A3A2A] to-[#2C2C2C] rounded-2xl p-8 text-white relative overflow-hidden">
-        <div class="relative z-1">
+      <div class="promotion-offer--delivery rounded-2xl p-6 sm:p-8 text-white relative overflow-hidden min-h-56">
+        <img src="../assets/images/banners/banner-2.png" alt="" aria-hidden="true" class="promotion-offer-art">
+        <div class="promotion-copy relative z-10">
           <span class="inline-block bg-white/20 rounded-full px-3 py-1 text-xs font-semibold mbe-3">Today Only</span>
-          <h2 class="text-2xl font-bold mbe-2">Free Delivery</h2>
+          <h2 class="text-2xl font-bold text-white mbe-2">Free Delivery</h2>
           <p class="text-white/80 mbe-4">On all orders above &#8377;299</p>
           <span class="inline-block bg-[#C5A54E] text-white rounded-full px-4 py-2 text-sm font-bold">Code: FREEDEL</span>
         </div>
       </div>
     </div>
-    <h2 class="text-xl font-bold text-black mbe-6">Hot Deals</h2>
-    <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+    <div id="hot-deals" class="flex items-end justify-between mbe-6">
+      <div>
+        <span class="text-xs font-semibold uppercase tracking-wider text-primary">Worth a look</span>
+        <h2 class="text-xl font-bold text-black mt-1">Popular deals</h2>
+      </div>
+      <span class="hidden text-sm text-gray-400 sm:inline">Shop your favorites for less</span>
+    </div>
+    <div class="grid grid-cols-2 md:grid-cols-3 xl:grid-cols-4 gap-4">
 
       <div class="bg-white rounded-xl border border-gray-200 p-3 hover:shadow-lg transition-shadow group">
         <div class="relative aspect-square bg-gray-50 rounded-lg overflow-hidden mbe-3">

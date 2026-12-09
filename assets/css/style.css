@@ -248,12 +248,84 @@ nav[aria-label="Product categories"] li[data-dropdown] {
     overflow: visible !important;
 }
 
-/* Category dropdown - force show below */
+/* Category dropdown placement is calculated from its trigger by main.js. */
 nav[aria-label="Product categories"] [data-dropdown-menu] {
-    top: 100% !important;
-    bottom: auto !important;
-    left: 0 !important;
     z-index: 50 !important;
+}
+
+/* Keep category-bar styling on the triggers; dropdowns need their own contrast. */
+nav[aria-label="Product categories"] [data-dropdown-menu] a,
+nav[aria-label="Product categories"] [data-dropdown-menu] span {
+    color: var(--color-gray-600) !important;
+}
+nav[aria-label="Product categories"] [data-dropdown-menu] i {
+    color: var(--color-primary) !important;
+}
+nav[aria-label="Product categories"] [data-dropdown-menu] a:hover,
+nav[aria-label="Product categories"] [data-dropdown-menu] a:hover span,
+nav[aria-label="Product categories"] [data-dropdown-menu] a:hover i {
+    color: white !important;
+}
+
+.promotion-copy {
+    max-width: 70%;
+}
+
+.promotion-cta {
+    align-self: flex-start;
+}
+
+.promotion-offer-art {
+    position: absolute;
+    inset-inline-end: -1.25rem;
+    bottom: 0;
+    width: 13rem;
+    height: 13rem;
+    object-fit: contain;
+    opacity: 0.85;
+}
+
+.about-hero {
+    background: linear-gradient(115deg, #2c2c1a 0%, #3a3a2a 100%);
+}
+
+.about-hero-visual {
+    max-height: 30rem;
+    object-fit: contain;
+}
+
+.about-promise {
+    background: linear-gradient(115deg, #2c2c1a 0%, #3a3a2a 100%);
+}
+
+.about-promise-card {
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    background: rgba(255, 255, 255, 0.05);
+}
+
+.promotion-offer--fresh {
+    background: linear-gradient(115deg, #c5a54e 0%, #9a7d2e 100%);
+}
+
+.promotion-offer--delivery {
+    background: linear-gradient(115deg, #3a3a2a 0%, #2c2c2c 100%);
+}
+
+@media (max-width: 480px) {
+    .promotion-copy {
+        max-width: 72%;
+    }
+
+    .promotion-offer-art {
+        width: 10rem;
+        height: 10rem;
+    }
+}
+
+@media (max-width: 767px) {
+    .about-hero-visual {
+        max-height: 20rem;
+    }
 }
 
 /* ---- Shop megamenu positioning and containment ---- */
@@ -294,10 +366,9 @@ nav[aria-label="Product categories"] [data-dropdown-menu] {
     background-color: white;
 }
 
-/* Links inside shop megamenu */
+/* Keep shop menu links within their columns and allow long labels to wrap. */
 [data-shop-megamenu-inner] a {
-    white-space: nowrap;
-    display: inline-block;
+    white-space: normal;
     position: relative;
     z-index: 10;
 }
